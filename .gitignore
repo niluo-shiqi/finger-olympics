@@ -1,0 +1,27 @@
+# virtual environments
+env_sim/
+env_blender/
+# training runs: only the final brains and the famous fails are kept
+runs/*
+!runs/fails/
+!runs/dive2/
+runs/dive2/*
+!runs/dive2/last.pt
+!runs/tramp6/
+runs/tramp6/*
+!runs/tramp6/last.pt
+!runs/lift4/
+runs/lift4/*
+!runs/lift4/last.pt
+!runs/hurdles6/
+runs/hurdles6/*
+!runs/hurdles6/it1500.pt
+# raw takes (the finished videos live in docs/)
+videos/
+clips/
+logs/
+# scratch
+__pycache__/
+dev/bench.py
+.claude/
+.env

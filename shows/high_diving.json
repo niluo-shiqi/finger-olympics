@@ -1,0 +1,57 @@
+{
+ "title": "HIGH DIVING",
+ "subtitle": [
+  "1.5 m platform. One hand. No wrist.",
+  "Eight dives, one brain, learned by trial and error"
+ ],
+ "segments": [
+  {
+   "video": "videos/dive/back_3-4.mp4",
+   "caption": "Back 3/4 somersault",
+   "sub": "Judges' total: 15.3"
+  },
+  {
+   "video": "videos/dive/reverse_3-4.mp4",
+   "caption": "Reverse 3/4 somersault",
+   "sub": "Judges' total: 17.85"
+  },
+  {
+   "video": "videos/dive/forward_1_1-4.mp4",
+   "caption": "Forward 1 1/4 somersaults",
+   "sub": "Judges' total: 18.7"
+  },
+  {
+   "video": "videos/dive/inward_1_1-4.mp4",
+   "caption": "Inward 1 1/4 somersaults",
+   "sub": "Judges' total: 21.25"
+  },
+  {
+   "video": "videos/dive/back_1_3-4.mp4",
+   "caption": "Back 1 3/4 somersaults",
+   "sub": "Judges' total: 22.1"
+  },
+  {
+   "video": "videos/dive/reverse_1_3-4.mp4",
+   "caption": "Reverse 1 3/4 somersaults",
+   "sub": "Difficulty 2.9",
+   "score": true
+  },
+  {
+   "video": "videos/dive/forward_2_1-4.mp4",
+   "caption": "Forward 2 1/4 somersaults",
+   "sub": "Difficulty 3",
+   "score": true
+  },
+  {
+   "video": "videos/dive/inward_2_1-4.mp4",
+   "caption": "Inward 2 1/4 somersaults",
+   "sub": "Difficulty 3.3",
+   "score": true
+  }
+ ],
+ "end": [
+  "THAT IS A WRAP ON DIVING",
+  "The dives are pure simulated physics. The water, splash and thumbs-up are faked.",
+  "Judged by three AI judges with strong opinions"
+ ]
+}

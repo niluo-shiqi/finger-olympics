@@ -1,0 +1,22 @@
+{
+ "title": "3.1 M HURDLES",
+ "subtitle": [
+  "Lane 1 (orange): the Champion",
+  "Lane 2 (blue): the Bulldozer, an earlier brain that never learned to jump",
+  "Lane 3 (yellow): the Swan Diver, the Champion in its wild youth"
+ ],
+ "segments": [
+  {
+   "video": "videos/hurdles/race.mp4",
+   "caption": "The final",
+   "sub": "Five hurdles, 5 cm tall",
+   "score": true
+  }
+ ],
+ "end": [
+  "CHAMPION: 4.18 s, 0 KNOCKED DOWN",
+  "Bulldozer: 3.96 s, 5 knocked down. Faster. We do not talk about it.",
+  "Swan Diver: 0.63 m",
+  "Each lane was simulated separately"
+ ]
+}

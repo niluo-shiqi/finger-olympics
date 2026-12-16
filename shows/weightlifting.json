@@ -1,0 +1,31 @@
+{
+ "title": "WEIGHTLIFTING",
+ "subtitle": [
+  "Squat the barbell and hold it for 1.5 seconds",
+  "The athlete weighs 0.75 kg"
+ ],
+ "segments": [
+  {
+   "video": "videos/lift/5kg.mp4",
+   "caption": "Warm-up: 5 kg",
+   "sub": "6.7 times body weight"
+  },
+  {
+   "video": "videos/lift/20kg.mp4",
+   "caption": "Personal best: 20 kg",
+   "sub": "26.7 times body weight",
+   "score": true
+  },
+  {
+   "video": "videos/fails/lift_25kg.mp4",
+   "caption": "One more plate: 25 kg",
+   "sub": "33 times body weight. What could go wrong?",
+   "score": true
+  }
+ ],
+ "end": [
+  "20 KG. NO WRIST.",
+  "Simulated joints cannot snap. Real ones can.",
+  "Please do not try this with your robot"
+ ]
+}

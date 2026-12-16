@@ -1,0 +1,48 @@
+{
+ "title": "THE BLOOPERS",
+ "subtitle": [
+  "Every champion was terrible once",
+  "Half-trained brains, and one greedy barbell"
+ ],
+ "segments": [
+  {
+   "video": "videos/fails/dive50_forward_2_1-4.mp4",
+   "caption": "Forward 2 1/4, after 2 minutes of training",
+   "sub": "Enthusiasm: 10. Entry: no.",
+   "score": true
+  },
+  {
+   "video": "videos/fails/dive150_reverse_1_3-4.mp4",
+   "caption": "Reverse 1 3/4",
+   "sub": "It went the wrong way",
+   "score": true
+  },
+  {
+   "video": "videos/fails/hurdles_swan_dive.mp4",
+   "caption": "Hurdles, the Swan Diver",
+   "sub": "Why run when you can belly-flop?",
+   "score": true
+  },
+  {
+   "video": "videos/fails/trampoline_flyaway.mp4",
+   "caption": "Trampoline: 11 somersaults in a row",
+   "sub": "Everything is going so well",
+   "score": true
+  },
+  {
+   "video": "videos/fails/dive150_inward_2_1-4.mp4",
+   "caption": "Inward 2 1/4",
+   "sub": "Managed about a third of it"
+  },
+  {
+   "video": "videos/fails/lift_25kg.mp4",
+   "caption": "25 kg",
+   "sub": "One millimetre of glory"
+  }
+ ],
+ "end": [
+  "NO HANDS WERE HARMED",
+  "Well. One hand. Repeatedly.",
+  "Water, splash and floating are faked. The failing is simulated physics."
+ ]
+}

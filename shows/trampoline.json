@@ -1,0 +1,20 @@
+{
+ "title": "TRAMPOLINE",
+ "subtitle": [
+  "Eight moves, five somersaults",
+  "The next move is only called after each landing"
+ ],
+ "segments": [
+  {
+   "video": "videos/trampoline/routine.mp4",
+   "caption": "The routine",
+   "sub": "5 somersaults, 4 of them in a row",
+   "score": true
+  }
+ ],
+ "end": [
+  "FIVE SOMERSAULTS, STILL ON THE BED",
+  "It finishes this routine 96% of the time",
+  "The sheet bends on film only. In the simulation it is a springy flat plate."
+ ]
+}
